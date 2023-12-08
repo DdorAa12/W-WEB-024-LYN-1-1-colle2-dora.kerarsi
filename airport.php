@@ -1,5 +1,4 @@
 <?php
-
 $str = $argv[1];
 $dif = 0;
 for ($i = 0; $i < strlen($str); $i++) {
@@ -9,5 +8,4 @@ for ($i = 0; $i < strlen($str); $i++) {
         echo substr($str, 0, $diff);
     }
     echo PHP_EOL;
-    shell_exec('ls');
 }
